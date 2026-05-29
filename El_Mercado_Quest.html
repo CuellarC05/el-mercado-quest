@@ -159,6 +159,27 @@ h1.title{font-family:var(--fdisp);font-size:clamp(30px,4.6vw,62px);line-height:1
 h1.title .accent{color:var(--gold);display:block}
 h1.title .teal{color:var(--teal2)}
 .subtitle{font-family:var(--fbody);font-weight:500;font-size:clamp(15px,1.7vw,22px);color:var(--muted);margin-top:14px;max-width:680px;line-height:1.4}
+.endnote{
+  margin-top:24px;
+  max-width:780px;
+  padding:16px 18px;
+  border:1px solid var(--bd);
+  border-radius:18px;
+  background:linear-gradient(180deg,rgba(29,42,77,.92),rgba(15,22,41,.86));
+  color:#DDE7FA;
+  box-shadow:var(--shadow);
+  line-height:1.55;
+}
+.endnote .label{
+  display:block;
+  margin-bottom:7px;
+  font-family:var(--fmono);
+  font-size:10px;
+  letter-spacing:.18em;
+  text-transform:uppercase;
+  color:var(--gold2);
+}
+.endnote .copy{font-size:14px}
 
 ul.quests{list-style:none;margin-top:28px;display:flex;flex-direction:column;gap:14px;max-width:880px}
 ul.quests li{
@@ -404,6 +425,7 @@ function bodyFor(s){
     let h='';
     if(s.subtitle) h+='<p class="subtitle">'+s.subtitle+'</p>';
     h+='<div style="margin-top:30px;font-family:var(--fmono);font-size:14px;color:var(--teal2);letter-spacing:.1em">► QUEST 13/13 COMPLETADO &nbsp;·&nbsp; NIVEL MAXIMO ALCANZADO</div>';
+    h+='<div class="endnote"><span class="label">Nota final</span><div class="copy">&copy; 2026 Cecilia Cuellar. Built with curiosity and purpose in collaboration with Claude Opus 4.6.</div></div>';
     return h;
   }
   return s.body_html||'';
